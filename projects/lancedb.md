@@ -8,5 +8,5 @@ An open-source database for vector-search built with persistent storage, which g
 - [Open Pull Requests](https://github.com/lancedb/lancedb/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
 - Latest Release: [v0.42.1](https://github.com/lancedb/lancedb/releases/tag/v0.42.1) at 2026-11-30T21:58:09Z
 
-- Stars: [12049](https://github.com/lancedb/lancedb/stargazers)
+- Stars: [12058](https://github.com/lancedb/lancedb/stargazers)
 
