@@ -8,5 +8,5 @@ An Elasticsearch alternative built on Postgres.
 - [Open Pull Requests](https://github.com/paradedb/paradedb/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
 - Latest Release: [v0.28.0](https://github.com/paradedb/paradedb/releases/tag/v0.28.0) at 2026-12-08T15:17:56Z
 
-- Stars: [9596](https://github.com/paradedb/paradedb/stargazers)
+- Stars: [9600](https://github.com/paradedb/paradedb/stargazers)
 
