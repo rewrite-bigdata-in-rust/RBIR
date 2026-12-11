@@ -5,7 +5,7 @@ A unified data access layer, empowering users to seamlessly and efficiently retr
 
 - License: [Apache License 2.0](https://spdx.org/licenses/Apache-2.0.html)
 - Latest Release: [v0.60.0](https://github.com/apache/opendal/releases/tag/v0.60.0) at 2026-12-08T06:27:14Z
-- Stars: [5552](https://github.com/apache/opendal/stargazers)
+- Stars: [5554](https://github.com/apache/opendal/stargazers)
 
 
 - [Contributors](https://github.com/apache/opendal/graphs/contributors)
