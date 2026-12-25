@@ -8,5 +8,5 @@ An open-source, cloud-native, unified time series database for metrics, logs and
 - [Open Pull Requests](https://github.com/GreptimeTeam/greptimedb/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
 - Latest Release: [v1.3.3](https://github.com/GreptimeTeam/greptimedb/releases/tag/v1.3.3) at 2026-12-18T06:55:05Z
 
-- Stars: [6915](https://github.com/GreptimeTeam/greptimedb/stargazers)
+- Stars: [6919](https://github.com/GreptimeTeam/greptimedb/stargazers)
 

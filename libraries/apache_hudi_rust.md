@@ -5,7 +5,7 @@ Rust implementation of [Apache Hudi](https://hudi.apache.org/)
 
 - License: [Apache License 2.0](https://spdx.org/licenses/Apache-2.0.html)
 - Latest Release: [release-0.7.0](https://github.com/apache/hudi-rs/releases/tag/release-0.7.0) at 2026-12-15T22:04:55Z
-- Stars: [288](https://github.com/apache/hudi-rs/stargazers)
+- Stars: [289](https://github.com/apache/hudi-rs/stargazers)
 
 
 - [Contributors](https://github.com/apache/hudi-rs/graphs/contributors)
