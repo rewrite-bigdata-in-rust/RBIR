@@ -8,5 +8,5 @@ Open source time series database for metrics, events, and real-time analytics.
 - [Open Pull Requests](https://github.com/influxdata/influxdb/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
 - Latest Release: [v3.12.4](https://github.com/influxdata/influxdb/releases/tag/v3.12.4) at 2026-12-21T17:45:46Z
 
-- Stars: [31907](https://github.com/influxdata/influxdb/stargazers)
+- Stars: [31911](https://github.com/influxdata/influxdb/stargazers)
 
