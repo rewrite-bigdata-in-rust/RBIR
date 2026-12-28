@@ -8,5 +8,5 @@ A high-performance accelerator for [Apache Spark](https://spark.apache.org/), bu
 - [Open Pull Requests](https://github.com/apache/datafusion-comet/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
 - Latest Release: [1.3.0](https://github.com/apache/datafusion-comet/releases/tag/1.3.0) at 2026-12-21T18:46:57Z
 
-- Stars: [1334](https://github.com/apache/datafusion-comet/stargazers)
+- Stars: [1335](https://github.com/apache/datafusion-comet/stargazers)
 
