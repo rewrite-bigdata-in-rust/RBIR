@@ -5,7 +5,7 @@ Native Rust implementation of [Apache Arrow](https://github.com/apache/arrow)
 
 - License: [Apache License 2.0](https://spdx.org/licenses/Apache-2.0.html)
 - Latest Release: [60.3.0](https://github.com/apache/arrow-rs/releases/tag/60.3.0) at 2026-12-26T00:30:15Z
-- Stars: [3701](https://github.com/apache/arrow-rs/stargazers)
+- Stars: [3703](https://github.com/apache/arrow-rs/stargazers)
 
 
 - [Contributors](https://github.com/apache/arrow-rs/graphs/contributors)
