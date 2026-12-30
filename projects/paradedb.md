@@ -6,7 +6,7 @@ An Elasticsearch alternative built on Postgres.
 - [Contributors](https://github.com/paradedb/paradedb/graphs/contributors)
 - [Open Issues](https://github.com/paradedb/paradedb/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen)
 - [Open Pull Requests](https://github.com/paradedb/paradedb/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen)
-- Latest Release: [v0.28.4](https://github.com/paradedb/paradedb/releases/tag/v0.28.4) at 2026-12-23T20:28:12Z
+- Latest Release: [v0.28.5](https://github.com/paradedb/paradedb/releases/tag/v0.28.5) at 2026-12-29T20:54:05Z
 
-- Stars: [9644](https://github.com/paradedb/paradedb/stargazers)
+- Stars: [9646](https://github.com/paradedb/paradedb/stargazers)
 
